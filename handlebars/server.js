@@ -1,7 +1,8 @@
-import express from 'express';
-import { engine } from 'express-handlebars';
+const express = require('express');
+const { engine } = require('express-handlebars');
+const path = require('path');
 
-import controllers from './controllers'
+const controllers = require('./controllers');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -12,12 +13,8 @@ app.set('views', './views');
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-// app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.use(controllers);
-
-app.get('/', (req, res) => {
-    res.render(home);
-});
 
 app.listen(PORT, () => console.log(`App listening on port ${PORT}!`));
