@@ -1,5 +1,5 @@
 <div class="banner-bg">
-    <div class="text bg-black bg-opacity-40 d-flex flex-column">
+    <div class="text bg-black bg-opacity-20 d-flex flex-column w-50">
         <h1>Officiant of Love</h1>
         <h2>Celebrating Life. Honoring Love. Creating Meaning</h2>
         <div class="page-break"></div>
@@ -8,8 +8,16 @@
         <p>Weddings | Vow Renewals | Funerals | Baptisms | Quinceañeras</p>
     </div> 
 </div>
-<div class="stats-bg">
+<div class="stats-bg d-flex justify-content-around">
     {{#each stats as |stat|}}
-
+        {{> stats }}
     {{/each}}
+</div>
+<div class="milestones-bg">
+    <h2 class="text-center">Every Milestone Deserves Meaning</h2>
+    <div class="d-flex">
+        {{#each milestones as |milestone|}}
+            {{> milestones }}
+        {{/each}}
+    </div>
 </div>
