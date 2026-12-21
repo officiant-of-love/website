@@ -26,26 +26,31 @@ router.get('/', (req, res) => {
     const milestones = [
         {
             image: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            imageAlt: '',
             title: 'Weddings',
             text: 'Personalized ceremonies that celebrate your unique love story'
         },
         {
             image: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            imageAlt: '',
             title: 'Vow Renewals',
             text: 'Reaffirm your commitment and celebrate the journey you share.'
         },
         {
             image: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            imageAlt: '',
             title: 'Funerals & Celebrations of Life',
             text: "Honor a loved one's life, legacy, and impact with a meaningful service."
         },
         {
             image: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            imageAlt: '',
             title: 'Baptisms & Baby Blessings',
             text: 'Welcome your little one with a heartfelt ceremony for your family and beliefs.'
         },
                 {
             image: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            imageAlt: '',
             title: 'Quinceañeras',
             text: 'A beautiful celebration of growth, family, and new beginnings.'
         },
