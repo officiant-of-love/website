@@ -25,12 +25,19 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     transform: rotate(270deg)
 }
 
-.banner-bg .text > h1,p,h2 {
+.banner-bg .text > h1,
+.banner-bg .text > p,
+.banner-bg .text > h2 {
     color: white;
 }
 
 .banner-bg .btn {
     border-color: var(--primary-bg);
+    padding: 6px 32px;
+}
+
+.stats-container {
+    line-height: 1;
 }
 
 .stats-container .title {
@@ -40,6 +47,11 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
 
 .stats-container .text {
     font-size: 20px;
+    width: 195px;
+}
+
+.stats-container .icon img {
+    width: 50px;
 }
 
 .milestone .btn {
