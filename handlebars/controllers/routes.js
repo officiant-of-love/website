@@ -3,22 +3,22 @@ const router = require('express').Router();
 router.get('/', (req, res) => {
     const stats = [
         {
-            icon: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            icon: '/imgs/marriage.png',
             title: '400+',
             text: 'Couples United in Marriage'
         },
         {
-            icon: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            icon: '/imgs/lotus.png',
             title: '150+',
             text: 'Lives Lovingly Honored'
         },
         {
-            icon: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            icon: '/imgs/calendar.png',
             title: '2018',
             text: 'Established'
         },
         {
-            icon: 'https://img.icons8.com/sf-regular/48/FFFFFF/like.png',
+            icon: '/imgs/heart.png',
             title: '100%',
             text: 'Committed to Honoring Your Wishes'
         },
