@@ -25,6 +25,14 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     transform: rotate(270deg)
 }
 
+.banner-bg .text > h1,p,h2 {
+    color: white;
+}
+
+.banner-bg .btn {
+    border-color: var(--primary-bg);
+}
+
 .milestone .btn {
     background-color: var(--primary-bg);
     border: 1px solid var(--accent-color);
