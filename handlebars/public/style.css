@@ -3,7 +3,7 @@
     --accent-color: #a07b3e;
 }
 
-header, nav li, .stats-bg {
+header, nav li, .stats-bg, .milestone, .helena-bg {
     background-color: var(--primary-bg);
 }
 
