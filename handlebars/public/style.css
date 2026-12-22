@@ -33,6 +33,15 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     border-color: var(--primary-bg);
 }
 
+.stats-container .title {
+    color: var(--accent-color);
+    font-size: 40px;
+}
+
+.stats-container .text {
+    font-size: 20px;
+}
+
 .milestone .btn {
     background-color: var(--primary-bg);
     border: 1px solid var(--accent-color);
