@@ -1,3 +1,8 @@
+:root {
+    --primary-bg: #fcf5ed;
+    --accent-color: #a07b3e;
+}
+
 header {
-    background-color: #fcf5ed;
+    background-color: var(--primary-bg);
 }
