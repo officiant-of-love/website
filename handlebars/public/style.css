@@ -22,7 +22,8 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
 }
 
 .btn .arrow {
-    transform: rotate(270deg)
+    transform: rotate(270deg);
+    width: 20px;
 }
 
 .banner-bg .text > h1,
@@ -54,8 +55,17 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     width: 50px;
 }
 
+.stats-container .icon img::last-of-type {
+    width: 55px;
+}
+
 .milestone .btn {
     background-color: var(--primary-bg);
     border: 1px solid var(--accent-color);
     color: var(--accent-color);
+}
+
+.banner-two .btn {
+    max-width: fit-content;
+    padding: 6px 24px;
 }
