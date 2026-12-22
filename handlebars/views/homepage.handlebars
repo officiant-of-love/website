@@ -1,21 +1,21 @@
 <div class="banner-bg">
-    <div class="text bg-black bg-opacity-20 d-flex flex-column w-50">
-        <h1>Officiant of Love</h1>
-        <h2>Celebrating Life. Honoring Love. Creating Meaning</h2>
+    <div class="text bg-black bg-opacity-20 d-flex flex-column w-50 ">
+        <h1 class="text-center">Officiant of Love</h1>
+        <h2 class="text-center">Celebrating Life. Honoring Love. Creating Meaning</h2>
         <div class="page-break"></div>
-        <p>Los Angeles Wedding Officiant, Ordained Minister & Life Celebrant</p>
-        <p class="fst-italic">Personalized ceremonies for every belief, background, and chapter of life.</p>
+        <p class="text-center">Los Angeles Wedding Officiant, Ordained Minister & Life Celebrant</p>
+        <p class="fst-italic text-center">Personalized ceremonies for every belief, background, and chapter of life.</p>
         {{> button button-text="Let's Create Your Ceremony" arrow=true}}
-        <p>Weddings | Vow Renewals | Funerals | Baptisms | Quinceañeras</p>
+        <p class="text-center p-3">Weddings | Vow Renewals | Funerals | Baptisms | Quinceañeras</p>
     </div> 
 </div>
-<div class="stats-bg d-flex justify-content-around">
+<div class="stats-bg d-flex justify-content-around ">
     {{#each stats as |stat|}}
         {{> stats }}
     {{/each}}
 </div>
 <div class="milestones-bg">
-    <h2 class="text-center">Every Milestone Deserves Meaning</h2>
+    <h2 class="text-center ">Every Milestone Deserves Meaning</h2>
     <div class="d-flex">
         {{#each milestones as |milestone|}}
             {{> milestones }}
@@ -23,7 +23,9 @@
     </div>
 </div>
 <div class="helena-bg d-flex">
-    <div class="img"></div>
+    <div class="img w-50">
+        <img class="w-100" src="/imgs/helena.jpeg" alt="">
+    </div>
     <div class="text d-flex flex-column">
         <h2>Meet Helena</h2>
         <p>Aloha! I'm Helena Lei Lissauer, the founder of Officiant of Love, an ordained minister, professional officiant, and life celebrant.</p>

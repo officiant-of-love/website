@@ -1,6 +1,15 @@
 :root {
     --primary-bg: #fcf5ed;
     --accent-color: #a07b3e;
+    --serif-font: 'Times New Roman';
+}
+
+body {
+    font-family: var(--serif-font);
+}
+
+.accent-color {
+    color: var(--accent-color);
 }
 
 header, nav li, .stats-bg, .milestone, .helena-bg {
@@ -14,4 +23,10 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
 
 .btn .arrow {
     transform: rotate(270deg)
+}
+
+.milestone .btn {
+    background-color: var(--primary-bg);
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
 }
