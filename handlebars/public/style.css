@@ -3,6 +3,11 @@
     --accent-color: #a07b3e;
 }
 
-header {
+header, nav li, .stats-bg {
     background-color: var(--primary-bg);
+}
+
+.btn {
+    background-color: var(--accent-color);
+    color: white;
 }
