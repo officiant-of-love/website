@@ -11,3 +11,7 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     background-color: var(--accent-color);
     color: white;
 }
+
+.btn .arrow {
+    transform: rotate(270deg)
+}
