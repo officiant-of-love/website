@@ -55,7 +55,7 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     width: 50px;
 }
 
-.stats-container .icon img::last-of-type {
+.stats-container:nth-last-of-type(n+3) .icon img {
     width: 55px;
 }
 
