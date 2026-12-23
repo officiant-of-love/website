@@ -2,6 +2,7 @@
     --primary-bg: #fcf5ed;
     --accent-color: #a07b3e;
     --serif-font: 'Times New Roman';
+    --secondary-accent: #e2c69c;
 }
 
 body {
@@ -59,10 +60,21 @@ header, nav li, .stats-bg, .milestone, .helena-bg {
     width: 55px;
 }
 
+.stats-bg .line {
+    border-right: 1px solid var(--secondary-accent);
+    width: 1px;
+}
+
+.stats-bg .line:last-of-type {
+    display: none;
+}
+
 .milestone .btn {
     background-color: var(--primary-bg);
     border: 1px solid var(--accent-color);
     color: var(--accent-color);
+    max-width: 150px;
+    max-height: 24px;
 }
 
 .banner-two .btn {
